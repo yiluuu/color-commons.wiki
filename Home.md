@@ -11,3 +11,5 @@ Color Commons is programmed with over 900 different color names, utilizing the c
 By activating Color Commons, New American Public Art and The Greenway hope to make Boston a more playable city, one where existing urban infrastructure can be reused in ways that enhance person-to-city and person-to-person connections. In 2016, The Greenway made a commitment to playability through their hire of a full-time Play Coordinator. Both groups hope to continue their collaborations to put Boston on the map of cities across the globe that have joined the movement to make their urban spaces more playable.
 
 Color Commons will be on display through Winter 2017 and the phone number for texting the system will be posted on site throughout the installation.
+
+Please visit [our website](http://www.newamericanpublicart.com/color-commons-2017) for more information.
